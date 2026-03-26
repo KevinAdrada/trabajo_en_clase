@@ -1,0 +1,98 @@
+.margen{
+    background-color: rgb(226, 152, 255);
+    margin: 12px 8px 15px 20px;
+    border: 5px solid blue;
+    width: 20%;
+    height: 20%;
+    padding: 8px;
+}
+
+.margen01{
+    background-color: cadetblue;
+    height: 50px;
+    width: 60px;
+    box-sizing: border-box;    
+    /* overflow: scroll; */          /* crear barra de desplazamiento */
+    /* overflow: hidden; */          /* coloca el texto dentro del cuadro sin desbordarse */
+    overflow: visible;               /* permite que el texto se desborde del cuadro */
+    outline: 1px solid yellow;
+
+
+
+}
+
+.texto{
+    color: rgb(77, 255, 0);
+}
+
+/* .titulo{
+    font-size: 36px;
+    font-family: Arial, Helvetica, sans-serif;
+} */
+.titulo {
+    font-family: "Monoton", sans-serif;
+    word-spacing: 30px;
+    font-weight: 400;
+    text-align: center;
+    /* text-shadow: 5px 3px rebeccapurple; */       /* sombra para el texto */
+    text-shadow: 1px 1px 2px rebeccapurple, 
+    0 0 10px rgb(8, 0, 255), 
+    0 0 20px rgb(0, 251, 255);
+}
+
+.texto02{
+    font-family: "Akaya Kanadaka", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    text-align: right;
+}
+
+a:link{
+    color: brown;     /* al dar click en el link */
+}
+
+a:visited{
+    color: coral;     /* cuando el link ya fue visitado */
+}
+
+a:hover{
+    color: darkblue;    /* al pasar el mouse */
+}
+
+a:active{
+    color: red;         /* al mantener presionado */
+}
+
+ul{
+    /* list-style: none; */
+    width: 50px;
+    background-color: rgb(178, 251, 227);
+    padding-left: 0;
+}
+
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+th, td{
+    border: 1px solid black;
+    padding: 8px;
+}
+th{
+    color: white;
+    background-color: rgb(109, 109, 251);
+}
+
+tr:nth-child(even){
+    background-color: rgb(158, 255, 240);
+}
+tr:nth-child(odd){
+    background-color: rgb(151, 255, 189);
+}
+
+tr:hover{
+    background-color: rgb(164, 255, 198);
+    color: darkblue;
+    cursor: pointer;
+}
